@@ -1,0 +1,7 @@
+fruit_type,harmonised_variety,physical_fruits,mean_brix,median_brix,std_brix,minimum,maximum
+Guava,Indian,1,6.25,6.25,,6.25,6.25
+Guava,Red guava,67,9.514,9.65,1.095,7.3,11.75
+Guava,Thai guava,4,8.179,8.117,0.982,7.333,9.15
+Guava,White guava,88,12.459,12.8,1.843,5.5,16.25
+Mango,Neelam,27,25.688,26.05,2.572,18.85,29.3
+Mango,Totapuri,26,16.786,16.567,2.218,11.85,20.99
