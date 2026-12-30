@@ -1,0 +1,74 @@
+{
+  "model_name": "Final Extra Trees Brix Regressor",
+  "target": "brix",
+  "scope": [
+    "Guava",
+    "Mango"
+  ],
+  "training_observations": 442,
+  "physical_fruit_groups": 213,
+  "fruit_counts": {
+    "Guava": 326,
+    "Mango": 116
+  },
+  "variety_counts": {
+    "Guava | Indian": 2,
+    "Guava | Red guava": 136,
+    "Guava | Thai guava": 11,
+    "Guava | White guava": 177,
+    "Mango | Neelam": 54,
+    "Mango | Totapuri": 62
+  },
+  "spectral_features": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "R",
+    "I",
+    "S",
+    "J",
+    "T",
+    "U",
+    "V",
+    "W",
+    "K",
+    "L"
+  ],
+  "categorical_features": [
+    "fruit_type",
+    "variety"
+  ],
+  "preprocessing": {
+    "spectral_missing_values": "Median imputation fitted on training data",
+    "categorical_encoding": "OneHotEncoder(handle_unknown='ignore')"
+  },
+  "estimator": "sklearn.ensemble.ExtraTreesRegressor",
+  "hyperparameters": {
+    "n_estimators": 300,
+    "max_depth": 20,
+    "min_samples_leaf": 2,
+    "max_features": 0.7,
+    "random_state": 42
+  },
+  "validation_reference": {
+    "method": "5-fold GroupKFold by physical-fruit group_id",
+    "observations": 442,
+    "groups": 213,
+    "rmse_brix": 1.7889,
+    "mae_brix": 1.3496,
+    "r2": 0.8911,
+    "note": "These are Script 23 out-of-fold validation results, not training-set metrics for the final full-data fit."
+  },
+  "software": {
+    "python": "3.12.10",
+    "scikit_learn": "1.9.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "joblib": "1.5.3"
+  }
+}
